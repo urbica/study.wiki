@@ -8,6 +8,9 @@ iOS: работает на версии из AppStore
 
 Спецификация MapCSS: http://wiki.openstreetmap.org/wiki/MapCSS/0.2
 
+Шаблон стиля (почти пустой): https://dl.dropboxusercontent.com/u/26463539/template.zip  
+Текущая версия стиля для примера: https://dl.dropboxusercontent.com/u/26463539/clear.zip  
+
 Настройка стилей может быть двумя способами: 
 
 1. MAPS.ME.Designer
@@ -15,8 +18,6 @@ https://github.com/mapsme/omim/tree/map-style-editor-new — можно собр
 https://www.dropbox.com/s/7daoct8x3w2efs8/MAPS.ME.Designer.1.8.6.dmg — бинарник для OSX  
 
 2. Запуск скрипта: https://github.com/mapsme/kothic  
-Стиль для примера: https://dl.dropboxusercontent.com/u/26463539/clear.zip  
-
 `python src/libkomwm.py -s ~/kothic-master/clear/style-clear/style.mapcss -o ~/kothic-master/clear/style-clear/out/drules_proto`
 
 Чтобы запустить скрипт нужно: Google Protobuf  
