@@ -36,7 +36,9 @@ https://github.com/mapsme/omim/tree/master/data/styles/clear
 
 ###Отладка на устройстве
 
-Android: maps.me/debug
-iOS: из AppStore
+Android: http://maps.me/debug  
+
+iOS: работает на версии из AppStore  
+
 
 
