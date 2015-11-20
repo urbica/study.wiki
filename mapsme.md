@@ -1,9 +1,11 @@
 ## Ссылки к мастер-классу 21 ноября
 
+**Отладка на устройстве**
+Android: http://maps.me/debug  
+iOS: работает на версии из AppStore  
+
 
 Спецификация MapCSS: http://wiki.openstreetmap.org/wiki/MapCSS/0.2
-
-
 
 Настройка стилей может быть двумя способами: 
 
@@ -34,11 +36,6 @@ https://github.com/mapsme/omim/blob/map-style-editor-new/data/mapcss-mapping.csv
 Стили в мастере:  
 https://github.com/mapsme/omim/tree/master/data/styles/clear  
 
-###Отладка на устройстве
-
-Android: http://maps.me/debug  
-
-iOS: работает на версии из AppStore  
 
 
 
