@@ -19,6 +19,7 @@ https://pypi.python.org/packages/2.7/p/protobuf/protobuf-2.6.1-py2.7.egg#md5=070
 
 И два файла в папке со стилями: 
 mapcss-dynamic.txt  
+
 mapcss-mapping.csv  
 
 Взять их можно отсюда: https://github.com/mapsme/omim/blob/map-style-editor-new/data/  
