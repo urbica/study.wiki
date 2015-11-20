@@ -3,6 +3,8 @@
 
 Спецификация MapCSS: http://wiki.openstreetmap.org/wiki/MapCSS/0.2
 
+
+
 Настройка стилей может быть двумя способами: 
 
 1. MAPS.ME.Designer
@@ -19,7 +21,6 @@ https://pypi.python.org/packages/2.7/p/protobuf/protobuf-2.6.1-py2.7.egg#md5=070
 
 И два файла в папке со стилями: 
 mapcss-dynamic.txt  
-
 mapcss-mapping.csv  
 
 Взять их можно отсюда: https://github.com/mapsme/omim/blob/map-style-editor-new/data/  
@@ -32,3 +33,10 @@ https://github.com/mapsme/omim/blob/map-style-editor-new/data/mapcss-mapping.csv
 
 Стили в мастере:  
 https://github.com/mapsme/omim/tree/master/data/styles/clear  
+
+###Отладка на устройстве
+
+Android: maps.me/debug
+iOS: из AppStore
+
+
