@@ -40,6 +40,7 @@ Android: http://maps.me/debug
 iOS: работает на версии из AppStore 
 
 Как заливать стили:
-Android: через Android File Manager копируем всё содержимое папки `/out` в папку `/MapsWithMe` на устройстве. 
+Android: через Android File Manager копируем всё содержимое папки `/out` в папку `/MapsWithMe` на устройстве.  
+
 iOS: через iTunes заливаем в файлы drules_proto.bin + drules_proto.txt + папку /xhdpi 
 
