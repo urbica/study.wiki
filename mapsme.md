@@ -1,11 +1,5 @@
 ## Ссылки к мастер-классу 21 ноября
 
-**Отладка на устройстве**  
-
-Android: http://maps.me/debug  
-iOS: работает на версии из AppStore  
-
-
 Спецификация MapCSS: http://wiki.openstreetmap.org/wiki/MapCSS/0.2
 
 Шаблон стиля (почти пустой): https://dl.dropboxusercontent.com/u/26463539/template.zip  
@@ -39,5 +33,13 @@ https://github.com/mapsme/omim/blob/map-style-editor-new/data/mapcss-mapping.csv
 https://github.com/mapsme/omim/tree/master/data/styles/clear  
 
 
+###Отладка на устройстве
 
+Версии MAPS.ME:  
+Android: http://maps.me/debug  
+iOS: работает на версии из AppStore 
+
+Как заливать стили:
+Android: через Android File Manager копируем всё содержимое папки `/out` в папку `/MapsWithMe` на устройстве. 
+iOS: через iTunes заливаем в файлы drules_proto.bin + drules_proto.txt + папку /xhdpi 
 
